@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine G30 - Relatório de Sucesso BFC Auto Show</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0f19;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #111827;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #374151;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="text-gray-100 min-h-screen flex flex-col justify-between custom-scrollbar">
+
+    <!-- Top Navigation -->
+    <header class="border-b border-gray-800 bg-gray-900/80 backdrop-blur-md sticky top-0 z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <!-- Brand Info -->
+            <div class="flex items-center gap-3">
+                <div class="p-2.5 bg-gradient-to-tr from-amber-500 to-orange-600 rounded-xl shadow-lg shadow-orange-500/10">
+                    <i data-lucide="gauge" class="w-6 h-6 text-white"></i>
+                </div>
+                <div>
+                    <h1 class="font-extrabold text-xl tracking-tight bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
+                        BFC AUTO SHOW
+                    </h1>
+                    <p class="text-xs text-amber-500 font-semibold tracking-widest uppercase">Vitrine G30 - Portal de Performance</p>
+                </div>
+            </div>
+
+            <!-- Client Status Badge -->
+            <div class="flex items-center gap-4">
+                <div class="text-right hidden sm:block">
+                    <p class="text-xs text-gray-400">Proprietário</p>
+                    <p class="text-sm font-bold text-gray-200">Fabrício Teodoro</p>
+                </div>
+                <div class="h-8 w-[1px] bg-gray-800 hidden sm:block"></div>
+                <span class="px-3 py-1.5 bg-emerald-500/10 border border-emerald-500/20 rounded-full text-xs font-semibold text-emerald-400 flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Parceria Ativa (57 Dias)
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 md:px-6 py-8 w-full flex-grow space-y-8">
+        
+        <!-- Welcome Hero & Summary -->
+        <section class="bg-gradient-to-r from-gray-900 via-gray-950 to-gray-900 border border-gray-800 rounded-3xl p-6 md:p-8 relative overflow-hidden shadow-2xl">
+            <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -left-10 -top-10 w-64 h-64 bg-emerald-500/5 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div class="space-y-3 max-w-2xl">
+                    <span class="px-2.5 py-1 bg-amber-500/10 text-amber-400 rounded-md text-xs font-bold uppercase tracking-wider">MARCO DE SUCESSO</span>
+                    <h2 class="text-2xl md:text-3.5xl font-extrabold text-white leading-tight">
+                        Parabéns pelas <span class="text-emerald-400 underline decoration-emerald-400/30 decoration-wavy">3 vendas</span> realizadas, Fabrício!
+                    </h2>
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        A <strong class="text-gray-200 font-semibold">Vitrine G30</strong> desbloqueou um novo canal de vendas para o seu estoque. Em menos de 2 meses, seu capital parado girou rapidamente, trazendo dinheiro de volta para o caixa da loja e otimizando seu pátio.
+                    </p>
+                </div>
+                <!-- Dynamic Quick Stats -->
+                <div class="flex flex-wrap gap-4 lg:self-stretch">
+                    <div class="flex-1 min-w-[140px] bg-gray-900/60 border border-gray-800 rounded-2xl p-4 flex flex-col justify-between">
+                        <span class="text-xs text-gray-500 font-medium">Dias Ativo</span>
+                        <span class="text-2xl font-extrabold text-gray-100 mt-2">57</span>
+                        <span class="text-[10px] text-gray-400 mt-1">Iniciado em 16/04</span>
+                    </div>
+                    <div class="flex-1 min-w-[140px] bg-emerald-950/20 border border-emerald-500/20 rounded-2xl p-4 flex flex-col justify-between">
+                        <span class="text-xs text-emerald-400/80 font-medium">Sucessos G30</span>
+                        <span class="text-2xl font-extrabold text-emerald-400 mt-2">3 Placas</span>
+                        <span class="text-[10px] text-emerald-500 mt-1">Carros Vendidos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KPI Metrics Grid -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Metric 1: Capital Liberado -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-5 hover:border-gray-700 transition duration-300 relative overflow-hidden group">
+                <div class="absolute right-4 top-4 text-emerald-500/10 group-hover:text-emerald-500/20 transition duration-300">
+                    <i data-lucide="trending-up" class="w-12 h-12"></i>
+                </div>
+                <p class="text-xs text-gray-400 font-medium uppercase tracking-wider">Est. Faturamento Destravado</p>
+                <p class="text-3xl font-black text-emerald-400 mt-3">R$ 180.000</p>
+                <p class="text-xs text-gray-500 mt-2 flex items-center gap-1">
+                    <i data-lucide="info" class="w-3.5 h-3.5"></i>
+                    Com base no valor médio por veículo
+                </p>
+            </div>
+
+            <!-- Metric 2: ROI Real -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-5 hover:border-gray-700 transition duration-300 relative overflow-hidden group">
+                <div class="absolute right-4 top-4 text-amber-500/10 group-hover:text-amber-500/20 transition duration-300">
+                    <i data-lucide="activity" class="w-12 h-12"></i>
+                </div>
+                <p class="text-xs text-gray-400 font-medium uppercase tracking-wider">Retorno sobre Investimento</p>
+                <p class="text-3xl font-black text-white mt-3">100x <span class="text-xs font-semibold text-amber-500">ROI</span></p>
+                <p class="text-xs text-gray-500 mt-2 flex items-center gap-1">
+                    <i data-lucide="check-circle" class="w-3.5 h-3.5 text-emerald-500"></i>
+                    Investido: R$ 1.800 (3 parcelas)
+                </p>
+            </div>
+
+            <!-- Metric 3: Tempo Médio de Venda -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-5 hover:border-gray-700 transition duration-300 relative overflow-hidden group">
+                <div class="absolute right-4 top-4 text-blue-500/10 group-hover:text-blue-500/20 transition duration-300">
+                    <i data-lucide="zap" class="w-12 h-12"></i>
+                </div>
+                <p class="text-xs text-gray-400 font-medium uppercase tracking-wider">Tempo de Giro G30</p>
+                <p class="text-3xl font-black text-blue-400 mt-3">19 Dias</p>
+                <p class="text-xs text-emerald-400 mt-2 flex items-center gap-1">
+                    <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
+                    57% mais rápido que o tradicional
+                </p>
+            </div>
+
+            <!-- Metric 4: Satisfação e Conversão -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-5 hover:border-gray-700 transition duration-300 relative overflow-hidden group">
+                <div class="absolute right-4 top-4 text-purple-500/10 group-hover:text-purple-500/20 transition duration-300">
+                    <i data-lucide="star" class="w-12 h-12"></i>
+                </div>
+                <p class="text-xs text-gray-400 font-medium uppercase tracking-wider">Eficiência de Anúncio</p>
+                <p class="text-3xl font-black text-purple-400 mt-3">100%</p>
+                <p class="text-xs text-gray-500 mt-2 flex items-center gap-1">
+                    <i data-lucide="thumbs-up" class="w-3.5 h-3.5 text-purple-400"></i>
+                    Três placas anunciadas, 3 vendidas
+                </p>
+            </div>
+        </section>
+
+        <!-- Charts Section (Evolution and comparison) -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Chart: Giro de Estoque (Traditional vs Vitrine G30) -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 lg:col-span-2 space-y-4">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-lg font-bold text-white">Giro de Estoque & Velocidade de Vendas</h3>
+                        <p class="text-xs text-gray-400">Comparativo do tempo médio de pátio parado em dias</p>
+                    </div>
+                    <span class="px-2 py-1 bg-emerald-500/10 text-emerald-400 rounded text-[10px] font-bold">Giro Otimizado</span>
+                </div>
+                <div class="h-64 relative">
+                    <canvas id="giroChart"></canvas>
+                </div>
+                <div class="grid grid-cols-2 gap-4 pt-2 border-t border-gray-800 text-center text-xs">
+                    <div>
+                        <p class="text-gray-400">Média Tradicional (Sua Região)</p>
+                        <p class="text-lg font-bold text-amber-500 mt-1">45 Dias</p>
+                    </div>
+                    <div class="border-l border-gray-800">
+                        <p class="text-gray-400">Média com Vitrine G30</p>
+                        <p class="text-lg font-bold text-emerald-400 mt-1">19 Dias</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual Timeline of Achievements -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">Linha do Tempo de Sucesso</h3>
+                    <div class="space-y-5 relative before:absolute before:left-3 before:top-2 before:bottom-2 before:w-[2px] before:bg-gray-800">
+                        <!-- Event 1 -->
+                        <div class="flex gap-4 relative">
+                            <div class="w-6 h-6 rounded-full bg-emerald-500/20 border-2 border-emerald-500 flex items-center justify-center text-[10px] font-bold text-emerald-400 z-10">1</div>
+                            <div class="space-y-1">
+                                <p class="text-xs text-gray-400">16 de Abril, 2026</p>
+                                <p class="text-sm font-bold text-white">Início da Parceria G30</p>
+                                <p class="text-xs text-gray-500">Contrato assinado, desbloqueio de canal.</p>
+                            </div>
+                        </div>
+                        <!-- Event 2 -->
+                        <div class="flex gap-4 relative">
+                            <div class="w-6 h-6 rounded-full bg-emerald-500/20 border-2 border-emerald-500 flex items-center justify-center text-[10px] font-bold text-emerald-400 z-10">2</div>
+                            <div class="space-y-1">
+                                <p class="text-xs text-gray-400">19 de Maio, 2026</p>
+                                <p class="text-sm font-bold text-white">Primeiras 2 Vendas Concluídas</p>
+                                <p class="text-xs text-gray-500">Dois veículos vendidos com rapidez na Vitrine.</p>
+                            </div>
+                        </div>
+                        <!-- Event 3 -->
+                        <div class="flex gap-4 relative">
+                            <div class="w-6 h-6 rounded-full bg-emerald-500/20 border-2 border-emerald-500 flex items-center justify-center text-[10px] font-bold text-emerald-400 z-10">3</div>
+                            <div class="space-y-1">
+                                <p class="text-xs text-gray-400">08 de Junho, 2026</p>
+                                <p class="text-sm font-bold text-white">Venda do Chevrolet Onix</p>
+                                <p class="text-xs text-gray-500">Terceira venda registrada: Placa SYR3C62.</p>
+                            </div>
+                        </div>
+                        <!-- Event 4 (Future upgrade) -->
+                        <div class="flex gap-4 relative">
+                            <div class="w-6 h-6 rounded-full bg-amber-500/20 border-2 border-amber-500/50 flex items-center justify-center text-[10px] font-bold text-amber-400 z-10 animate-pulse">4</div>
+                            <div class="space-y-1">
+                                <p class="text-xs text-amber-500 font-bold">Próximo Desafio</p>
+                                <p class="text-sm font-bold text-white">Upgrade para Pacote Ouro</p>
+                                <p class="text-xs text-gray-500">Expandir de 3 para 5 placas ativas simultâneas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plate Status Management & Pipeline Showcase -->
+        <section class="bg-gray-900 border border-gray-800 rounded-2xl p-6">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                <div>
+                    <h3 class="text-lg font-bold text-white">Status das Placas Contratadas</h3>
+                    <p class="text-xs text-gray-400">Acompanhamento operacional do seu pacote contratado de 3 placas</p>
+                </div>
+                <div class="flex gap-2">
+                    <button onclick="openModal('upgrade')" class="px-4 py-2 bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white rounded-lg text-xs font-bold transition duration-200 flex items-center gap-2 shadow-lg shadow-amber-500/10">
+                        <i data-lucide="plus-circle" class="w-4 h-4"></i> Adicionar Mais Placas
+                    </button>
+                </div>
+            </div>
+
+            <!-- Plates Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+                <!-- Plate 1: Sold -->
+                <div class="border border-gray-800 bg-gray-950/50 p-4 rounded-xl flex flex-col justify-between space-y-4 relative group hover:border-emerald-500/30 transition duration-300">
+                    <span class="absolute top-3 right-3 px-1.5 py-0.5 bg-emerald-500/20 text-[9px] font-black uppercase text-emerald-400 rounded">VENDIDO</span>
+                    <div class="space-y-1">
+                        <p class="text-xs text-gray-500 font-bold">PLACA 01</p>
+                        <h4 class="font-bold text-white text-base">Chevrolet Onix</h4>
+                        <p class="text-xs text-emerald-400 font-mono tracking-wider">SYR3C62</p>
+                    </div>
+                    <div class="pt-3 border-t border-gray-800 text-[11px] text-gray-400 space-y-1">
+                        <p class="flex justify-between"><span>Status:</span> <strong class="text-emerald-400">Finalizado</strong></p>
+                        <p class="flex justify-between"><span>Ciclo de Pátio:</span> <strong class="text-white">Rápido</strong></p>
+                    </div>
+                </div>
+
+                <!-- Plate 2: Sold -->
+                <div class="border border-gray-800 bg-gray-950/50 p-4 rounded-xl flex flex-col justify-between space-y-4 relative group hover:border-emerald-500/30 transition duration-300">
+                    <span class="absolute top-3 right-3 px-1.5 py-0.5 bg-emerald-500/20 text-[9px] font-black uppercase text-emerald-400 rounded">VENDIDO</span>
+                    <div class="space-y-1">
+                        <p class="text-xs text-gray-500 font-bold">PLACA 02</p>
+                        <h4 class="font-bold text-white text-base">Veículo Antigo 01</h4>
+                        <p class="text-xs text-emerald-400 font-mono tracking-wider">Placa Girada</p>
+                    </div>
+                    <div class="pt-3 border-t border-gray-800 text-[11px] text-gray-400 space-y-1">
+                        <p class="flex justify-between"><span>Status:</span> <strong class="text-emerald-400">Finalizado</strong></p>
+                        <p class="flex justify-between"><span>Ciclo de Pátio:</span> <strong class="text-white">Rápido</strong></p>
+                    </div>
+                </div>
+
+                <!-- Plate 3: Sold -->
+                <div class="border border-gray-800 bg-gray-950/50 p-4 rounded-xl flex flex-col justify-between space-y-4 relative group hover:border-emerald-500/30 transition duration-300">
+                    <span class="absolute top-3 right-3 px-1.5 py-0.5 bg-emerald-500/20 text-[9px] font-black uppercase text-emerald-400 rounded">VENDIDO</span>
+                    <div class="space-y-1">
+                        <p class="text-xs text-gray-500 font-bold">PLACA 03</p>
+                        <h4 class="font-bold text-white text-base">Veículo Antigo 02</h4>
+                        <p class="text-xs text-emerald-400 font-mono tracking-wider">Placa Girada</p>
+                    </div>
+                    <div class="pt-3 border-t border-gray-800 text-[11px] text-gray-400 space-y-1">
+                        <p class="flex justify-between"><span>Status:</span> <strong class="text-emerald-400">Finalizado</strong></p>
+                        <p class="flex justify-between"><span>Ciclo de Pátio:</span> <strong class="text-white">Rápido</strong></p>
+                    </div>
+                </div>
+
+                <!-- PLACA 4: LOCK (Gatilho para Upgrade) -->
+                <div class="border-2 border-dashed border-gray-800 bg-gray-900/30 p-4 rounded-xl flex flex-col justify-between items-center text-center space-y-4 relative group cursor-pointer hover:border-amber-500/40 hover:bg-amber-500/5 transition duration-300" onclick="openModal('upgrade')">
+                    <div class="my-auto space-y-2 flex flex-col items-center">
+                        <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-500 group-hover:text-amber-500 group-hover:bg-amber-500/10 transition duration-300">
+                            <i data-lucide="lock" class="w-5 h-5"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <p class="text-xs text-amber-500 font-bold tracking-widest">PLACA 04</p>
+                            <h4 class="font-bold text-gray-400 text-sm group-hover:text-white transition">Desbloquear Canal</h4>
+                            <p class="text-[10px] text-gray-500 max-w-[140px] mx-auto">Venda mais veículos em paralelo</p>
+                        </div>
+                    </div>
+                    <span class="text-[11px] font-bold text-amber-500 flex items-center gap-1 group-hover:underline">Fazer Upgrade <i data-lucide="chevron-right" class="w-3 h-3"></i></span>
+                </div>
+
+                <!-- PLACA 5: LOCK (Gatilho para Upgrade) -->
+                <div class="border-2 border-dashed border-gray-800 bg-gray-900/30 p-4 rounded-xl flex flex-col justify-between items-center text-center space-y-4 relative group cursor-pointer hover:border-amber-500/40 hover:bg-amber-500/5 transition duration-300" onclick="openModal('upgrade')">
+                    <div class="my-auto space-y-2 flex flex-col items-center">
+                        <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-500 group-hover:text-amber-500 group-hover:bg-amber-500/10 transition duration-300">
+                            <i data-lucide="lock" class="w-5 h-5"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <p class="text-xs text-amber-500 font-bold tracking-widest">PLACA 05</p>
+                            <h4 class="font-bold text-gray-400 text-sm group-hover:text-white transition">Desbloquear Canal</h4>
+                            <p class="text-[10px] text-gray-500 max-w-[140px] mx-auto">Venda mais veículos em paralelo</p>
+                        </div>
+                    </div>
+                    <span class="text-[11px] font-bold text-amber-500 flex items-center gap-1 group-hover:underline">Fazer Upgrade <i data-lucide="chevron-right" class="w-3 h-3"></i></span>
+                </div>
+            </div>
+            
+            <!-- Recommendations Banner / Attention Notes -->
+            <div class="mt-6 p-4 bg-gray-950/60 border border-gray-800 rounded-xl grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="flex items-start gap-3">
+                    <div class="p-1.5 bg-blue-500/10 text-blue-400 rounded mt-0.5">
+                        <i data-lucide="image" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-gray-200"> Discovery em Otimização</h4>
+                        <p class="text-xs text-gray-400">Refazer anúncios e fotos desfocadas para melhor conversão.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="p-1.5 bg-amber-500/10 text-amber-400 rounded mt-0.5">
+                        <i data-lucide="shield-check" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-gray-200"> Kardian em Avaliação</h4>
+                        <p class="text-xs text-gray-400">Ajudar no preenchimento da avaliação técnica do veículo.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3">
+                    <div class="p-1.5 bg-emerald-500/10 text-emerald-400 rounded mt-0.5">
+                        <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-gray-200">Oportunidade Ouro</h4>
+                        <p class="text-xs text-gray-400">Pronto para anunciar mais 2 placas e otimizar pátio parado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive ROI and Performance Simulator -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            
+            <!-- Simulator Card -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between space-y-6">
+                <div>
+                    <h3 class="text-lg font-bold text-white">Simulador de Giro & Faturamento</h3>
+                    <p class="text-xs text-gray-400">Ajuste o número de placas anunciadas e veja o potencial financeiro de retorno acumulado no semestre.</p>
+                </div>
+                
+                <!-- Range Slider -->
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center text-xs font-bold text-gray-400">
+                        <span>VOLUME DE ANÚNCIOS</span>
+                        <span id="sliderValue" class="text-amber-500 text-sm">3 Placas Simultâneas</span>
+                    </div>
+                    <input type="range" id="platesRange" min="1" max="10" value="3" class="w-full h-2 bg-gray-800 rounded-lg appearance-none cursor-pointer accent-amber-500">
+                    <div class="flex justify-between text-[10px] text-gray-500 font-medium">
+                        <span>1 Carro</span>
+                        <span>5 Carros (Ideal)</span>
+                        <span>10 Carros (Máximo)</span>
+                    </div>
+                </div>
+
+                <!-- Live Metrics Output -->
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-gray-800">
+                    <div>
+                        <p class="text-xs text-gray-500">Estimativa de Carros/Ano</p>
+                        <p id="calcEstSold" class="text-xl font-bold text-white mt-1">~18 Veículos</p>
+                    </div>
+                    <div class="border-l border-gray-800 pl-4">
+                        <p class="text-xs text-gray-500">Capital Médio Recuperado/Ano</p>
+                        <p id="calcEstRevenue" class="text-xl font-bold text-emerald-400 mt-1">R$ 1.080.000</p>
+                    </div>
+                </div>
+
+                <!-- Call to Action inside Simulator -->
+                <button onclick="openModal('upgrade')" class="w-full py-3 bg-gray-800 hover:bg-gray-700 text-gray-200 hover:text-white rounded-xl text-xs font-bold transition duration-200 flex items-center justify-center gap-2">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-amber-500"></i> Solicitar Upgrade do Plano Atual (R$ 600)
+                </button>
+            </div>
+
+            <!-- Client Action Portal: Prova Social & Suporte Mariana -->
+            <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-lg font-bold text-white">Central de Sucesso & Mariana (CS)</h3>
+                            <p class="text-xs text-gray-400">Envie suas atualizações rápidas, fotos melhores e prova social</p>
+                        </div>
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                    </div>
+                    
+                    <!-- Form for Social Proof and Updates -->
+                    <div class="space-y-3">
+                        <div>
+                            <label class="block text-[11px] font-bold text-gray-400 mb-1">PROVA SOCIAL (ONIX SYR3C62)</label>
+                            <textarea id="testimonialInput" placeholder="Olá Fabrício, escreva aqui seu depoimento rápido sobre a venda rápida do Onix ou envie um áudio para Mariana!" class="w-full h-16 bg-gray-950 border border-gray-800 rounded-lg p-2.5 text-xs text-gray-300 focus:outline-none focus:border-amber-500/50 resize-none"></textarea>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-3">
+                            <button onclick="submitTestimonial()" class="py-2.5 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 rounded-lg text-xs font-bold transition duration-200 flex items-center justify-center gap-2 border border-emerald-500/20">
+                                <i data-lucide="check" class="w-4 h-4"></i> Enviar Depoimento
+                            </button>
+                            <button onclick="requestPhotoHelp()" class="py-2.5 bg-blue-500/10 hover:bg-blue-500/20 text-blue-400 rounded-lg text-xs font-bold transition duration-200 flex items-center justify-center gap-2 border border-blue-500/20">
+                                <i data-lucide="image" class="w-4 h-4"></i> Suporte p/ Discovery
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-gray-800 flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-full bg-amber-500/10 flex items-center justify-center text-amber-500 shrink-0">
+                        <i data-lucide="phone-call" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs">
+                        <p class="font-bold text-white">Próximo Marco de Sucesso:</p>
+                        <p class="text-gray-400 mt-0.5">Mariana ligará para validar novas placas e colher a prova social.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-950 border-t border-gray-900 px-6 py-6 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+            <p>© 2026 Vitrine G30 & BFC Auto Show. Todos os direitos reservados.</p>
+            <p>Criado de forma personalizada em 12 de Junho de 2026 para Fabrício Teodoro.</p>
+        </div>
+    </footer>
+
+    <!-- Upgrade / Action Modal -->
+    <div id="actionModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-50 p-4 hidden">
+        <div class="bg-gray-900 border border-gray-800 rounded-2xl max-w-md w-full p-6 space-y-4 shadow-2xl relative">
+            <button onclick="closeModal()" class="absolute right-4 top-4 text-gray-400 hover:text-white transition">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            
+            <div id="modalUpgradeContent" class="space-y-4">
+                <div class="p-3 bg-amber-500/10 text-amber-500 rounded-full w-fit">
+                    <i data-lucide="crown" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-white">Upgrade para Pacote Ouro</h3>
+                    <p class="text-xs text-gray-400 mt-1">Leve sua BFC Auto Show para o próximo nível operacional aumentando a capacidade de anúncios.</p>
+                </div>
+                
+                <div class="space-y-2 text-xs">
+                    <div class="flex justify-between p-2.5 bg-gray-950 rounded-lg">
+                        <span class="text-gray-400">Placas Atuais (Bronze)</span>
+                        <strong class="text-white">3 placas simultâneas</strong>
+                    </div>
+                    <div class="flex justify-between p-2.5 bg-amber-500/10 rounded-lg border border-amber-500/20">
+                        <span class="text-amber-400">Pacote Ouro</span>
+                        <strong class="text-amber-400">5+ placas simultâneas</strong>
+                    </div>
+                </div>
+
+                <p class="text-xs text-gray-400">
+                    O pacote Ouro permite girar carros de menor liquidez muito mais rapidamente, garantindo consistência no fluxo de caixa.
+                </p>
+
+                <div class="flex gap-2">
+                    <button onclick="confirmUpgrade()" class="flex-1 py-2.5 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-lg text-xs font-bold transition">
+                        Solicitar Upgrade (Falar com Mariana)
+                    </button>
+                    <button onclick="closeModal()" class="px-4 py-2.5 bg-gray-800 text-gray-300 hover:text-white rounded-lg text-xs font-bold transition">
+                        Cancelar
+                    </button>
+                </div>
+            </div>
+
+            <div id="modalSuccessContent" class="space-y-4 hidden text-center py-4">
+                <div class="p-3 bg-emerald-500/10 text-emerald-400 rounded-full w-fit mx-auto">
+                    <i data-lucide="check-circle" class="w-8 h-8"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white">Solicitação Recebida!</h3>
+                <p class="text-xs text-gray-400 max-w-xs mx-auto">
+                    Notificamos a Mariana sobre seu interesse. Ela entrará em contato com você em instantes para configurar suas novas placas.
+                </p>
+                <button onclick="closeModal()" class="px-6 py-2 bg-gray-800 text-white rounded-lg text-xs font-bold transition mx-auto block">
+                    Fechar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Message Bar -->
+    <div id="feedbackToast" class="fixed bottom-6 right-6 bg-gray-900 border border-emerald-500/30 p-4 rounded-xl shadow-2xl flex items-center gap-3 transform translate-y-24 transition duration-300 pointer-events-none z-50">
+        <div class="p-1.5 bg-emerald-500/10 text-emerald-400 rounded-lg">
+            <i data-lucide="check" class="w-5 h-5"></i>
+        </div>
+        <div>
+            <p class="text-xs font-bold text-white" id="toastTitle">Sucesso!</p>
+            <p class="text-[10px] text-gray-400" id="toastMessage">Sua ação foi processada com sucesso.</p>
+        </div>
+    </div>
+
+    <!-- Script Section -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Chart.js Configuration
+        const ctx = document.getElementById('giroChart').getContext('2d');
+        const giroChart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Vitrine G30 (Parceria)', 'Giro Padrão Tradicional (Mercado)'],
+                datasets: [{
+                    label: 'Média de Dias de Pátio',
+                    data: [19, 45],
+                    backgroundColor: [
+                        'rgba(16, 185, 129, 0.2)', // Emerald green
+                        'rgba(245, 158, 11, 0.2)'  // Amber
+                    ],
+                    borderColor: [
+                        'rgba(16, 185, 129, 1)',
+                        'rgba(245, 158, 11, 1)'
+                    ],
+                    borderWidth: 2,
+                    borderRadius: 8,
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function(context) {
+                                return ` ${context.parsed.y} dias em média`;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: '#1f2937'
+                        },
+                        ticks: {
+                            color: '#9ca3af',
+                            font: {
+                                size: 11
+                            }
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            color: '#9ca3af',
+                            font: {
+                                size: 11,
+                                weight: 'bold'
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Interactive ROI Slider Elements
+        const range = document.getElementById('platesRange');
+        const sliderValue = document.getElementById('sliderValue');
+        const calcEstSold = document.getElementById('calcEstSold');
+        const calcEstRevenue = document.getElementById('calcEstRevenue');
+
+        const AVG_CAR_VALUE = 60000; // Est average cost of car (R$ 60k)
+        const ROTATION_PER_PLATE_YEARLY = 6; // each active ad slot turns roughly 6 cars a year at 19 days cycle
+
+        range.addEventListener('input', (e) => {
+            const val = e.target.value;
+            sliderValue.textContent = `${val} Placas Simultâneas`;
+            
+            // Calculate simulated stats
+            const yearlyCars = Math.round(val * ROTATION_PER_PLATE_YEARLY);
+            const yearlyRevenue = yearlyCars * AVG_CAR_VALUE;
+
+            calcEstSold.textContent = `~${yearlyCars} Veículos`;
+            calcEstRevenue.textContent = `R$ ${yearlyRevenue.toLocaleString('pt-BR')}`;
+        });
+
+        // Toast Handler
+        function showToast(title, message) {
+            const toast = document.getElementById('feedbackToast');
+            document.getElementById('toastTitle').textContent = title;
+            document.getElementById('toastMessage').textContent = message;
+            
+            toast.classList.remove('translate-y-24');
+            toast.classList.add('translate-y-0');
+            
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0');
+                toast.classList.add('translate-y-24');
+            }, 4000);
+        }
+
+        // Modal Handlers
+        function openModal(type) {
+            const modal = document.getElementById('actionModal');
+            document.getElementById('modalUpgradeContent').classList.remove('hidden');
+            document.getElementById('modalSuccessContent').classList.add('hidden');
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('actionModal').classList.add('hidden');
+        }
+
+        function confirmUpgrade() {
+            document.getElementById('modalUpgradeContent').classList.add('hidden');
+            document.getElementById('modalSuccessContent').classList.remove('hidden');
+        }
+
+        // Portal Submissions (Simulated integrations with Mari)
+        function submitTestimonial() {
+            const input = document.getElementById('testimonialInput');
+            if (!input.value.trim()) {
+                showToast("Ops!", "Por favor, digite alguma anotação ou depoimento antes de enviar.");
+                return;
+            }
+            showToast("Depoimento Enviado!", "Obrigado pela prova social, Mariana já recebeu e agendou a comemoração de sucesso!");
+            input.value = "";
+        }
+
+        function requestPhotoHelp() {
+            showToast("Suporte Solicitado", "Mariana recebeu o alerta e ligará para auxiliar nas fotos profissionais da Discovery.");
+        }
+    </script>
+</body>
+</html>
